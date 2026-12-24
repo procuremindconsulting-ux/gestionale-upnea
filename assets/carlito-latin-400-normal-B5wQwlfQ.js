@@ -1,0 +1,1 @@
+var e=new URL(`carlito-latin-400-normal-jEGHVXAP.woff`,import.meta.url).href;export{e as default};

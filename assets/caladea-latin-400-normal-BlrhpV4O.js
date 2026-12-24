@@ -1,0 +1,1 @@
+var e=new URL(`caladea-latin-400-normal-BdRVtv9R.woff`,import.meta.url).href;export{e as default};
